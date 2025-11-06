@@ -1,0 +1,49 @@
+{
+    "summary": {
+        "num_errors": 2,
+        "num_failures": 0,
+        "num_skips": 0,
+        "num_tests": 2
+    },
+    "tests": [
+        {
+            "data": {
+                "dynamic_param_error": false,
+                "execution_problem": "Parameter 'input': specify a dataset of the required format / build for parameter",
+                "inputs": {
+                    "action|action_selector": "summary",
+                    "data_type": "dna",
+                    "format": "fasta"
+                },
+                "status": "error",
+                "test_index": 0,
+                "time_seconds": 0.05845952033996582,
+                "tool_id": "amas",
+                "tool_version": "1.1"
+            },
+            "has_data": true,
+            "id": "amas-0"
+        },
+        {
+            "data": {
+                "dynamic_param_error": false,
+                "execution_problem": "Parameter 'input': specify a dataset of the required format / build for parameter, Parameter 'input_collection': specify a dataset collection of the correct type",
+                "inputs": {
+                    "action|action_selector": "concat",
+                    "action|concat_out": "test-data/concatenated.fasta",
+                    "action|part_format": "raxml",
+                    "data_type": "dna",
+                    "format": "fasta"
+                },
+                "status": "error",
+                "test_index": 1,
+                "time_seconds": 0.039719581604003906,
+                "tool_id": "amas",
+                "tool_version": "1.1"
+            },
+            "has_data": true,
+            "id": "amas-1"
+        }
+    ],
+    "version": "0.1"
+}
